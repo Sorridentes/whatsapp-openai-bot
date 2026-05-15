@@ -1,10 +1,14 @@
+"""Ponto de entrada para a aplicação de processamento em lote."""
+
 from typing import Any
 import logging
 import asyncio
 import threading
 import signal
-from app.utils.helpers import start_batch_monitor
+
 from waitress import serve
+
+from app.utils.helpers import start_batch_monitor
 from app import batch_processor, create_app
 
 
@@ -43,7 +47,7 @@ async def main():
 
 def signal_handler(signum: Any, frame: Any):
     """Handler para sinais de desligamento"""
-    logger.info(f"Recebido sinal {signum}, desligando...")
+    logger.info("Recebido sinal %s, desligando...", signum)
     _shutdown_event.set()
 
 
@@ -57,6 +61,6 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         logger.info("Servidor interrompido pelo usuário")
     except Exception as e:
-        logger.error(f"Erro não esperado: {e}", exc_info=True)
+        logger.error("Erro não esperado: %s", e, exc_info=True)
     finally:
         logger.info("Aplicação finalizada")
