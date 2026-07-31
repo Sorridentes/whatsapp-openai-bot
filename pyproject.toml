@@ -1,40 +1,9 @@
 [project]
-name = "whatsapp-openai-bot"
+name = "whatsapp-openai-bot-refactor"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "flask>=2.3.3",
-    "pydantic>=2.12.0",
-    "pymongo>=4.15.3",
-    "redis>=6.4.0",
-    "requests>=2.31.0",
-    "openai>=2.3.0",
-    "pycryptodome>=3.23.0",
-    "python-dotenv>=1.0.0",
-    "typing-extensions>=4.15.0",
-    "waitress>=3.0.2",
-    "cffi>=2.0.0",
-    "cryptography>=46.0.3",
-    "deprecation>=2.1.0",
-    "h2>=4.3.0",
-    "hpack>=4.1.0",
-    "hyperframe>=6.1.0",
-    "multidict>=6.7.0",
-    "packaging>=25.0",
-    "postgrest>=2.22.0",
-    "propcache>=0.4.1",
-    "pycparser>=2.23",
-    "pyjwt>=2.10.1",
-    "realtime>=2.22.0",
-    "storage3>=2.22.0",
-    "strenum>=0.4.15",
-    "supabase>=2.22.0",
-    "supabase-auth>=2.22.0",
-    "supabase-functions>=2.22.0",
-    "websockets>=15.0.1",
-    "yarl>=1.22.0",
-    "uvicorn>=0.15.0",
-    "pylint>=4.0.5",
+    "pylint>=4.0.6",
 ]
