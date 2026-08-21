@@ -1,6 +1,7 @@
 [MAIN]
 
 disable=
+      C0116, # missing-function-or-method-docstring
       C0115, # missing-class-docstring
       C0114, # missing-module
       
