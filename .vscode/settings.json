@@ -1,5 +1,14 @@
 {
-"editor.defaultFormatter": "ms-python.pylint",
-"python.analysis.typeEvaluation.strictListInference": true,
-"pylint.enabled": true
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "pylint.enabled": true,
+    "files.watcherExclude": {
+        "**/.venv/**": true,
+        "**/__pycache__/**": true,
+        "**/.git/objects/**": true
+    },
+    "search.exclude": {
+        "**/.venv": true,
+        "**/__pycache__": true,
+        "**/*.pyc": true
+    }
 }

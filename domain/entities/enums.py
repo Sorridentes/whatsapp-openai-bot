@@ -4,7 +4,7 @@ class MessageType(Enum):
     TEXT = "text"
     IMAGE = "image"
     VIDEO = "video"
-    Document = "document"
+    DOCUMENT = "document"
 
 class MessageDirection(Enum):
     INBOUND = "inbound"     # Mensagem recebida do usuário
